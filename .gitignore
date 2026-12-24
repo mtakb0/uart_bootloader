@@ -1,0 +1,30 @@
+# STM32CubeIDE derleme çıktıları
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# Eclipse / CubeIDE yerel dosyaları
+.metadata/
+language.settings.xml
+*.sfrview.prefs
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Editör / işletim sistemi
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
